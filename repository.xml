@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='utf-8'?>
+<extensions>
+  <plugins>
+    <plugin name="CarverC9Classic" version="1.0.0" minTarget="9.0" maxTarget="*">
+      <title>Carver C-9 Classic</title>
+      <desc>Three-switch circuit-derived Sonic Holography processor (unofficial). Linux x86-64.</desc>
+      <creator>Carver C-9 Project</creator>
+      <url>https://raw.githubusercontent.com/MisterMartin01/CarverC9Classic/main/CarverC9Classic-1.0.0.zip</url>
+      <sha>e361ca8bb75ae9ff7714d4aa5b528036b6842771</sha>
+      <link>https://github.com/MisterMartin01/CarverC9Classic</link>
+    </plugin>
+  </plugins>
+</extensions>
